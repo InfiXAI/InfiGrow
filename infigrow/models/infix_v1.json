@@ -1,0 +1,16 @@
+{
+    "model_type": "infix_v1",
+    "architectures": ["InfixV1ForCausalLM"],
+    "per_layer_keys": ["layer_types", "swiglu_limits", "swiglu_limits_shared"],
+    "moe": {
+        "num_experts_key": "n_routed_experts",
+        "top_k_key": "num_experts_per_tok",
+        "router_weight": "moe.gate.weight",
+        "router_bias": "moe.router_bias",
+        "router_type": "sigmoid",
+        "experts_fused": ["moe.gate_proj.weight", "moe.up_proj.weight", "moe.down_proj.weight"],
+        "expert_axis": 0,
+        "moe_layers_style": "first_k_dense",
+        "moe_layers_key": "first_k_dense_replace"
+    }
+}

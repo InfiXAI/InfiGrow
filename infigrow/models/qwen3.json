@@ -1,0 +1,5 @@
+{
+    "model_type": "qwen3",
+    "architectures": ["Qwen3ForCausalLM"],
+    "per_layer_keys": ["layer_types"]
+}
