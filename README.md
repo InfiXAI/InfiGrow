@@ -80,13 +80,6 @@ followed by depth growth. Right: width growth (top-k 6→8, experts 64→72) vs.
 - **Depth beats width:** +4.8 points for depth vs. +0.7 for width from the same checkpoint.
 - **They are complementary:** width first gives +0.9, and a later depth growth adds a further +3.5.
 
-### Practical tips
-
-- **Start short and fat:** a deep starting model is much harder to converge after depth growth.
-- **Prefer stacking for hybrid attention:** interposition breaks the SWA/full-attention interleaving.
-- **Re-warm the learning rate** for about 100 steps after a growth.
-- **Raise top-k in small steps**, and leave plenty of training after adding experts.
-
 ## Open Data
 
 We also open-source high-quality pre-training data for model-growth experiments:
