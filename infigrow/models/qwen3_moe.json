@@ -1,0 +1,15 @@
+{
+    "model_type": "qwen3_moe",
+    "architectures": ["Qwen3MoeForCausalLM"],
+    "per_layer_keys": ["layer_types"],
+    "moe": {
+        "num_experts_key": ["num_experts", "num_local_experts"],
+        "top_k_key": "num_experts_per_tok",
+        "router_weight": "mlp.gate.weight",
+        "router_type": "softmax",
+        "experts": "mlp.experts.${expert_index}.",
+        "moe_layers_style": "dense_list",
+        "moe_layers_key": "mlp_only_layers",
+        "moe_layers_step_key": "decoder_sparse_step"
+    }
+}
