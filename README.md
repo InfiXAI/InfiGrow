@@ -6,13 +6,13 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-InfiX--OpenGrowth-e05d2a)](https://huggingface.co/datasets/InfiX-ai/InfiX-OpenGrowth)
 [![License](https://img.shields.io/badge/License-Apache--2.0-5fa82a)](https://www.apache.org/licenses/LICENSE-2.0)
 
-[Highlights](#highlights) · [Introduction](#introduction) · [Results](#results) · [Open Data](#open-data) · [Quick Start](#quick-start) · [Citation](#citation)
+[Highlights](#highlights) · [Introduction](#introduction) · [Results](#results) · [Open Data](#open-data) · [Quick Start](#quick-start)
 
 </div>
 
 ## Highlights
 
-- **InfiX-V1, grown four times in depth and width:** [InfiX-V1-Base](https://huggingface.co/InfiX-ai/InfiX-V1-base)
+- **InfiX-V1, grown four times in depth and width:** [InfiX-V1-base](https://huggingface.co/InfiX-ai/InfiX-V1-base)
   surpasses DeepSeek-V4-Flash-Base and MiMo-V2.5-Base in pre-training, and after post-training InfiX-V1 surpasses
   DeepSeek-V4-Flash (0731) and GLM-5.3 Flash.
 - **One depth growth saves about 20% compute:** at equal total compute, one stacking step shifts the whole loss
